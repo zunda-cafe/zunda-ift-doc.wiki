@@ -1,1 +1,2 @@
-* IFTTTとは
+* 目次
+- [IFTTTとは](#IFTTTとは)
