@@ -1,1 +1,2 @@
-Welcome to the zunda-ift-doc wiki!
+# 目次
+- [IFTTTとは](#IFTTTとは)
