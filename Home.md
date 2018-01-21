@@ -1,2 +1,1 @@
-# 目次
-- [IFTTTとは](#IFTTTとは)
+Home
