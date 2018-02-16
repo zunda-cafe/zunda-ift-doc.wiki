@@ -9,26 +9,22 @@
 
 [AWS(クラウド)超入門 第1回 - Qiita](https://qiita.com/modokkin/items/fc1280eda4356816a3f9)
 
-### 今回のプロタイプでAWSの料金はいくらかかったのか（無料利用期限は終わっています）
-
-2/1 - 2/16 1.68 USD, 換算額 180.00 JPY
-
 ### 今回使ったAWSのサービス
 
 #### [Amazon S3](https://aws.amazon.com/jp/s3/?hp=tile&so-exp=below) (ストレージ) 
 スタティックWebサイト機能を利用しました。
-
 #### [AWS Lambda](https://aws.amazon.com/jp/lambda/?hp=tile&so-exp=below) (イベント発生時にコードを実行) 
 FROM と DEST を Python で書きました。
-
 #### [Amazon API Gateway](https://aws.amazon.com/jp/api-gateway/?hp=tile&so-exp=below) (API構築) 
 FROMのLambdaを呼び出すエンドポイントURLを作りました。
-
 #### [Amazon DynamoDB](https://aws.amazon.com/jp/dynamodb/?hp=tile&so-exp=below) (NoSQL DB) 
 FROMとDESTの糊付け的役割をもたせました。FROMで受け渡しデータをUPDATEして、UPDATE終了を契機にDESTが起動されます。
-
 #### [Amazon CloudWatch](https://aws.amazon.com/jp/cloudwatch/?hp=tile&so-exp=below) (モニタリング) 
 アプリケーションログを確認しました。Pythonのprint()の出力は全てログに出力されます。
+
+### 今回のプロタイプでAWSの料金はいくらかかったのか（無料利用期限は終わっています）
+
+2/1 - 2/16 1.68 USD, 換算額 180.00 JPY
 
 ## FROM
 
