@@ -9,8 +9,7 @@
 
 ### 今回使ったAWSのサービス
 
-1. [Amazon S3](https://aws.amazon.com/jp/s3/?hp=tile&so-exp=below) (ストレージ) 
-
+### [Amazon S3](https://aws.amazon.com/jp/s3/?hp=tile&so-exp=below) (ストレージ) 
 スタティックWebサイト機能を利用しました。
 
 1. [AWS Lambda](https://aws.amazon.com/jp/lambda/?hp=tile&so-exp=below) (イベント発生時にコードを実行) FROM と DEST を Python で書きました。
