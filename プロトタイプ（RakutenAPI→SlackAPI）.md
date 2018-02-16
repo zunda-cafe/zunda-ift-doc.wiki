@@ -9,7 +9,10 @@
 
 ### 今回使ったAWSのサービス
 
-1. [Amazon S3](https://aws.amazon.com/jp/s3/?hp=tile&so-exp=below) (ストレージ) スタティックWebサイト機能を利用しました。
+1. [Amazon S3](https://aws.amazon.com/jp/s3/?hp=tile&so-exp=below) (ストレージ) 
+
+スタティックWebサイト機能を利用しました。
+
 1. [AWS Lambda](https://aws.amazon.com/jp/lambda/?hp=tile&so-exp=below) (イベント発生時にコードを実行) FROM と DEST を Python で書きました。
 1. [Amazon API Gateway](https://aws.amazon.com/jp/api-gateway/?hp=tile&so-exp=below) (API構築) FROMのLambdaを呼び出すエンドポイントURLを作りました。
 1. [Amazon DynamoDB](https://aws.amazon.com/jp/dynamodb/?hp=tile&so-exp=below) (NoSQL DB) FROMとDESTの糊付け的役割をもたせました。FROMで受け渡しデータをUPDATEして、UPDATE終了を契機にDESTが起動されます。
