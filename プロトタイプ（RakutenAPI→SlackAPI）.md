@@ -12,9 +12,11 @@
 ### 今回使ったAWSのサービス
 
 #### [Amazon S3](https://aws.amazon.com/jp/s3/?hp=tile&so-exp=below) (ストレージ) 
-スタティックWebサイト機能を利用しました。
+スタティックWebサイト機能を利用しました。サーバーなしで静的Webサイトを作ることができます。
+
 #### [AWS Lambda](https://aws.amazon.com/jp/lambda/?hp=tile&so-exp=below) (イベント発生時にコードを実行) 
-FROM と DEST を Python で書きました。
+FROM と DEST を Python で書きました。サーバは用意する必要ありません。動いている時間で課金されます。リクエストのうち毎月最初の 1,000,000 件は無料。
+
 #### [Amazon API Gateway](https://aws.amazon.com/jp/api-gateway/?hp=tile&so-exp=below) (API構築) 
 FROMのLambdaを呼び出すエンドポイントURLを作りました。
 #### [Amazon DynamoDB](https://aws.amazon.com/jp/dynamodb/?hp=tile&so-exp=below) (NoSQL DB) 
