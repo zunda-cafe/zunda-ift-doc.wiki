@@ -20,7 +20,7 @@ FROM と DEST を Python で書きました。サーバは用意する必要あ�
 #### [Amazon API Gateway](https://aws.amazon.com/jp/api-gateway/?hp=tile&so-exp=below) (API構築) 
 FROMのLambdaを呼び出すエンドポイントURLを作りました。
 #### [Amazon DynamoDB](https://aws.amazon.com/jp/dynamodb/?hp=tile&so-exp=below) (NoSQL DB) 
-FROMとDESTの糊付け的役割をもたせました。FROMで受け渡しデータをUPDATEして、UPDATE終了を契機にDESTが起動されます。
+FROMとDESTの糊付け的役割をもたせました。FROMで受け渡しデータをUPDATEして、UPDATEトリガーでDESTが起動されます。
 #### [Amazon CloudWatch](https://aws.amazon.com/jp/cloudwatch/?hp=tile&so-exp=below) (モニタリング) 
 アプリケーションログを確認しました。Pythonのprint()の出力は全てログに出力されます。
 
