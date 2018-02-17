@@ -54,7 +54,7 @@ FROMとDESTの糊付け的役割をもたせました。FROMで受け渡しデ�
 		url = 'https://app.rakuten.co.jp/services/api/IchibaItem/Ranking/20170628'
 		payload = {
 			'format': 'json',
-			'applicationId': '1a9e7fed3a2e4411d1bb8df4e1adcc30',
+			'applicationId': 'xxxxxxxxxxxxxxxxxxxx',
 			'age': event['queryStringParameters']['age'],
 			'sex': event['queryStringParameters']['sex'],
 		}
@@ -113,7 +113,7 @@ FROMとDESTの糊付け的役割をもたせました。FROMで受け渡しデ�
 	def lambda_handler(event, context):
 		print("### {} ###".format(dir(context)))
 		print("### {} ###".format(context.aws_request_id))
-		url = 'https://hooks.slack.com/services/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'
+		url = 'https://hooks.slack.com/services/xxxxx/xxxxxxx/xxxxxxxxxx'
 	
 		for cnt, record in enumerate(event['Records']):
 			if cnt > 0:
